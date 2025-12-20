@@ -38,3 +38,20 @@ body {
     object-fit: cover;
     border: 3px solid #1a237e;
 }
+nav {
+  background-color: #1a1a2e;
+}
+
+nav a {
+  color: #ffffff;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
